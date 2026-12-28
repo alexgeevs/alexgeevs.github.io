@@ -22,6 +22,10 @@ h2 {
   text-align: right;
 }
 
+span.right {
+  float: right;
+}
+
 .grade-list {
   width: 22rem;
   max-width: 100%;
